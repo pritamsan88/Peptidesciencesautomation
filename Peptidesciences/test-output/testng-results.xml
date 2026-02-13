@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-06T16:52:20 IST" name="Default suite" finished-at="2026-02-06T16:56:04 IST" duration-ms="223163">
+    <groups>
+    </groups>
+    <test started-at="2026-02-06T16:52:20 IST" name="Default test" finished-at="2026-02-06T16:56:04 IST" duration-ms="223163">
+      <class name="checkout.Checkout2">
+        <test-method is-config="true" signature="broweropen()[pri:0, instance:checkout.Checkout2@5890e879]" started-at="2026-02-06T16:52:20 IST" name="broweropen" finished-at="2026-02-06T16:52:38 IST" duration-ms="17204" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- broweropen -->
+        <test-method signature="selectedproductcart()[pri:1, instance:checkout.Checkout2@5890e879]" started-at="2026-02-06T16:52:38 IST" name="selectedproductcart" finished-at="2026-02-06T16:53:03 IST" duration-ms="25767" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectedproductcart -->
+        <test-method is-config="true" signature="capturedscreenshopt(org.testng.ITestResult)[pri:0, instance:checkout.Checkout2@5890e879]" started-at="2026-02-06T16:53:03 IST" name="capturedscreenshopt" finished-at="2026-02-06T16:53:03 IST" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=selectedproductcart status=SUCCESS method=Checkout2.selectedproductcart()[pri:1, instance:checkout.Checkout2@5890e879] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- capturedscreenshopt -->
+        <test-method signature="nextstep()[pri:2, instance:checkout.Checkout2@5890e879]" started-at="2026-02-06T16:53:03 IST" name="nextstep" finished-at="2026-02-06T16:53:41 IST" duration-ms="37284" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- nextstep -->
+        <test-method is-config="true" signature="capturedscreenshopt(org.testng.ITestResult)[pri:0, instance:checkout.Checkout2@5890e879]" started-at="2026-02-06T16:53:41 IST" name="capturedscreenshopt" finished-at="2026-02-06T16:53:41 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=nextstep status=SUCCESS method=Checkout2.nextstep()[pri:2, instance:checkout.Checkout2@5890e879] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- capturedscreenshopt -->
+        <test-method signature="placeorder()[pri:3, instance:checkout.Checkout2@5890e879]" started-at="2026-02-06T16:53:41 IST" name="placeorder" finished-at="2026-02-06T16:56:04 IST" duration-ms="142767" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- placeorder -->
+        <test-method is-config="true" signature="capturedscreenshopt(org.testng.ITestResult)[pri:0, instance:checkout.Checkout2@5890e879]" started-at="2026-02-06T16:56:04 IST" name="capturedscreenshopt" finished-at="2026-02-06T16:56:04 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=placeorder status=SUCCESS method=Checkout2.placeorder()[pri:3, instance:checkout.Checkout2@5890e879] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- capturedscreenshopt -->
+      </class> <!-- checkout.Checkout2 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
